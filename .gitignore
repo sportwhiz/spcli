@@ -1,0 +1,17 @@
+# Binaries
+spcli
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go build/test artifacts
+test/cmd/mock-spaceship/server.test
+
+# Editor and OS
+.DS_Store
+*.swp
+*.tmp
+
+# Logs
+*.log
